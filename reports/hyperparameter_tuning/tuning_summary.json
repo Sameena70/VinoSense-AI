@@ -1,0 +1,48 @@
+{
+  "tuned_decision_tree_regressor": {
+    "best_params": {
+      "model__min_samples_split": 2,
+      "model__min_samples_leaf": 5,
+      "model__max_features": null,
+      "model__max_depth": 5
+    },
+    "best_cv_mean": 0.7581,
+    "best_cv_std": 0.0374,
+    "search_duration_sec": 10.71
+  },
+  "tuned_random_forest_regressor": {
+    "best_params": {
+      "model__n_estimators": 200,
+      "model__min_samples_split": 2,
+      "model__min_samples_leaf": 1,
+      "model__max_features": "log2",
+      "model__max_depth": 20
+    },
+    "best_cv_mean": 0.6893,
+    "best_cv_std": 0.0248,
+    "search_duration_sec": 28.94
+  },
+  "tuned_decision_tree_classifier": {
+    "best_params": {
+      "model__min_samples_split": 2,
+      "model__min_samples_leaf": 5,
+      "model__max_features": null,
+      "model__max_depth": 5
+    },
+    "best_cv_mean": 0.5413,
+    "best_cv_std": 0.0136,
+    "search_duration_sec": 1.09
+  },
+  "tuned_random_forest_classifier": {
+    "best_params": {
+      "model__n_estimators": 200,
+      "model__min_samples_split": 2,
+      "model__min_samples_leaf": 1,
+      "model__max_features": "log2",
+      "model__max_depth": 20
+    },
+    "best_cv_mean": 0.5859,
+    "best_cv_std": 0.0141,
+    "search_duration_sec": 32.49
+  }
+}

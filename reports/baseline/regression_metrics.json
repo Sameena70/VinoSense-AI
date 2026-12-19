@@ -1,0 +1,14 @@
+{
+  "dummy_regressor": {
+    "mae": 0.6995,
+    "mse": 0.7891,
+    "rmse": 0.8883,
+    "r2": -0.0
+  },
+  "linear_regression": {
+    "mae": 0.5529,
+    "mse": 0.5134,
+    "rmse": 0.7165,
+    "r2": 0.3494
+  }
+}

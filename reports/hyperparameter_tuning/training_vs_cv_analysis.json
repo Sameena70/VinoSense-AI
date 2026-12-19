@@ -1,0 +1,58 @@
+{
+  "tuned_decision_tree_regressor": {
+    "primary_metric": "rmse",
+    "train_cv_mean": 0.7069,
+    "val_cv_mean": 0.7581,
+    "val_cv_std": 0.0374,
+    "full_train_metrics": {
+      "mae": 0.5522,
+      "mse": 0.5025,
+      "rmse": 0.7089,
+      "r2": 0.3474
+    }
+  },
+  "tuned_random_forest_regressor": {
+    "primary_metric": "rmse",
+    "train_cv_mean": 0.2651,
+    "val_cv_mean": 0.6893,
+    "val_cv_std": 0.0248,
+    "full_train_metrics": {
+      "mae": 0.2075,
+      "mse": 0.0704,
+      "rmse": 0.2653,
+      "r2": 0.9086
+    }
+  },
+  "tuned_decision_tree_classifier": {
+    "primary_metric": "f1_macro",
+    "train_cv_mean": 0.5897,
+    "val_cv_mean": 0.5413,
+    "val_cv_std": 0.0136,
+    "full_train_metrics": {
+      "accuracy": 0.6024,
+      "balanced_accuracy": 0.5633,
+      "macro_precision": 0.6168,
+      "macro_recall": 0.5633,
+      "macro_f1": 0.5786,
+      "weighted_precision": 0.6132,
+      "weighted_recall": 0.6024,
+      "weighted_f1": 0.5989
+    }
+  },
+  "tuned_random_forest_classifier": {
+    "primary_metric": "f1_macro",
+    "train_cv_mean": 1.0,
+    "val_cv_mean": 0.5859,
+    "val_cv_std": 0.0141,
+    "full_train_metrics": {
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "weighted_precision": 1.0,
+      "weighted_recall": 1.0,
+      "weighted_f1": 1.0
+    }
+  }
+}

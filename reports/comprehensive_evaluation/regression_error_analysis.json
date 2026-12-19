@@ -1,0 +1,7 @@
+{
+  "best_model": "TunedRandomForestRegressor",
+  "residual_mean": -0.0062,
+  "residual_std": 0.6765,
+  "residual_min": -2.5034,
+  "residual_max": 3.434
+}

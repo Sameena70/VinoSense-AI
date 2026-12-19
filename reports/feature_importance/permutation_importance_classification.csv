@@ -1,0 +1,25 @@
+model,feature,importance_mean,importance_std,scoring,n_repeats
+TunedRandomForestClassifier,alcohol,0.1587871849578671,0.014862878804917606,f1_macro,10
+TunedRandomForestClassifier,chlorides,0.04243771352661803,0.007531878618644754,f1_macro,10
+TunedRandomForestClassifier,volatile acidity,0.040929178758149554,0.010388327440883631,f1_macro,10
+TunedRandomForestClassifier,total sulfur dioxide,0.03959585514923887,0.00725100955839154,f1_macro,10
+TunedRandomForestClassifier,density,0.03865971377632575,0.008669284216187645,f1_macro,10
+TunedRandomForestClassifier,free sulfur dioxide,0.030765749183452495,0.007541693654404423,f1_macro,10
+TunedRandomForestClassifier,sulphates,0.021480889912726363,0.005197496274696605,f1_macro,10
+TunedRandomForestClassifier,residual sugar,0.013136991607230664,0.004602608097218485,f1_macro,10
+TunedRandomForestClassifier,citric acid,0.010840110615738951,0.007788148363107436,f1_macro,10
+TunedRandomForestClassifier,wine_type,0.004766716662326154,0.003565755107132932,f1_macro,10
+TunedRandomForestClassifier,pH,0.0037613983700593655,0.004922197816443799,f1_macro,10
+TunedRandomForestClassifier,fixed acidity,0.0020976012948846433,0.00755995844419044,f1_macro,10
+TunedDecisionTreeClassifier,alcohol,0.19868402441367997,0.01994525304897195,f1_macro,10
+TunedDecisionTreeClassifier,volatile acidity,0.04618038791254399,0.007687698609013394,f1_macro,10
+TunedDecisionTreeClassifier,free sulfur dioxide,0.04186400198280208,0.007793446228567911,f1_macro,10
+TunedDecisionTreeClassifier,chlorides,0.022644251118461488,0.004765060459049392,f1_macro,10
+TunedDecisionTreeClassifier,sulphates,0.021307933308663894,0.003993686811843894,f1_macro,10
+TunedDecisionTreeClassifier,total sulfur dioxide,0.007627168855691891,0.001200845940670728,f1_macro,10
+TunedDecisionTreeClassifier,residual sugar,0.004553911410198263,0.002431450180802792,f1_macro,10
+TunedDecisionTreeClassifier,pH,0.0017827592759251053,0.0018678312583701117,f1_macro,10
+TunedDecisionTreeClassifier,density,0.001166839838979572,0.000923982994719788,f1_macro,10
+TunedDecisionTreeClassifier,fixed acidity,0.0,0.0,f1_macro,10
+TunedDecisionTreeClassifier,wine_type,0.0,0.0,f1_macro,10
+TunedDecisionTreeClassifier,citric acid,-0.00015471864674561077,0.0011737852327834,f1_macro,10

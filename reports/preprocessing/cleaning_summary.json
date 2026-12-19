@@ -1,0 +1,24 @@
+{
+  "red_wine": {
+    "name": "red_wine",
+    "raw_rows": 1599,
+    "exact_duplicates_removed": 240,
+    "duplicate_percentage": 15.01,
+    "cleaned_rows": 1359,
+    "outliers_removed": 0,
+    "missing_values_after_cleaning": 0
+  },
+  "white_wine": {
+    "name": "white_wine",
+    "raw_rows": 4898,
+    "exact_duplicates_removed": 937,
+    "duplicate_percentage": 19.13,
+    "cleaned_rows": 3961,
+    "outliers_removed": 0,
+    "missing_values_after_cleaning": 0
+  },
+  "combined_cleaned_rows": 5320,
+  "combined_retained_duplicates_rows": 6497,
+  "duplicate_policy": "Exact full-row duplicates removed in primary cleaned datasets to prevent train/test data leakage; retained-duplicates comparison dataset preserved.",
+  "outlier_policy": "All statistical outliers retained as valid physicochemical observations."
+}

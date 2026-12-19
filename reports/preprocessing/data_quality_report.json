@@ -1,0 +1,61 @@
+{
+  "raw_validation": {
+    "red_wine": {
+      "name": "red_wine_raw",
+      "rows": 1599,
+      "columns": 12,
+      "missing_values": 0,
+      "infinite_values": 0,
+      "negative_feature_values": {},
+      "target_min": 3,
+      "target_max": 8,
+      "target_dtype": "int64",
+      "dtypes": {
+        "fixed acidity": "float64",
+        "volatile acidity": "float64",
+        "citric acid": "float64",
+        "residual sugar": "float64",
+        "chlorides": "float64",
+        "free sulfur dioxide": "float64",
+        "total sulfur dioxide": "float64",
+        "density": "float64",
+        "pH": "float64",
+        "sulphates": "float64",
+        "alcohol": "float64",
+        "quality": "int64"
+      }
+    },
+    "white_wine": {
+      "name": "white_wine_raw",
+      "rows": 4898,
+      "columns": 12,
+      "missing_values": 0,
+      "infinite_values": 0,
+      "negative_feature_values": {},
+      "target_min": 3,
+      "target_max": 9,
+      "target_dtype": "int64",
+      "dtypes": {
+        "fixed acidity": "float64",
+        "volatile acidity": "float64",
+        "citric acid": "float64",
+        "residual sugar": "float64",
+        "chlorides": "float64",
+        "free sulfur dioxide": "float64",
+        "total sulfur dioxide": "float64",
+        "density": "float64",
+        "pH": "float64",
+        "sulphates": "float64",
+        "alcohol": "float64",
+        "quality": "int64"
+      }
+    }
+  },
+  "processed_files": {
+    "red_cleaned": "C:\\Users\\Legion\\Desktop\\Task 5 - Decision Trees and Random Forests\\VinoSense AI\\data\\processed\\winequality_red_cleaned.csv",
+    "white_cleaned": "C:\\Users\\Legion\\Desktop\\Task 5 - Decision Trees and Random Forests\\VinoSense AI\\data\\processed\\winequality_white_cleaned.csv",
+    "combined_cleaned": "C:\\Users\\Legion\\Desktop\\Task 5 - Decision Trees and Random Forests\\VinoSense AI\\data\\processed\\winequality_combined_cleaned.csv",
+    "combined_retained_duplicates": "C:\\Users\\Legion\\Desktop\\Task 5 - Decision Trees and Random Forests\\VinoSense AI\\data\\processed\\winequality_combined_retained_duplicates.csv"
+  },
+  "status": "PASS"
+}

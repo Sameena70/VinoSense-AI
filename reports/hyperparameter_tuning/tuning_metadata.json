@@ -1,0 +1,8 @@
+{
+  "train_records": 4256,
+  "test_records": 1064,
+  "cv_regression": "KFold(n_splits=5, shuffle=True, random_state=42)",
+  "cv_classification": "StratifiedKFold(n_splits=5, shuffle=True, random_state=42)",
+  "n_iter": 20,
+  "random_state": 42
+}

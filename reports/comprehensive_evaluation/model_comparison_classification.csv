@@ -1,0 +1,7 @@
+model,cv_macro_f1_mean,cv_macro_f1_std,train_macro_f1,test_macro_f1,test_accuracy,test_balanced_accuracy
+DummyClassifier,0.2026,0.0002,0.2026,0.2027,0.437,0.3333
+LogisticRegression,0.5496,0.0151,0.55,0.5693,0.6062,0.5587
+DecisionTreeClassifier,0.495,0.0082,1.0,0.5028,0.5254,0.5009
+RandomForestClassifier,0.5812,0.0181,1.0,0.6122,0.6391,0.6007
+TunedDecisionTreeClassifier,0.5413,0.0136,0.5786,0.5675,0.6024,0.5528
+TunedRandomForestClassifier,0.5857,0.014,1.0,0.6216,0.6429,0.6086

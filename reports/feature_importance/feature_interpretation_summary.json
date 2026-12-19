@@ -1,0 +1,17 @@
+{
+  "top_regression_features": [
+    "num__alcohol",
+    "num__density",
+    "num__volatile acidity",
+    "num__free sulfur dioxide",
+    "num__total sulfur dioxide"
+  ],
+  "top_classification_features": [
+    "num__alcohol",
+    "num__density",
+    "num__volatile acidity",
+    "num__total sulfur dioxide",
+    "num__sulphates"
+  ],
+  "causation_disclaimer": "Feature importance measures model reliance, not causal effect."
+}

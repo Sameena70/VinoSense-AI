@@ -1,0 +1,5 @@
+dataset,raw_rows,duplicates_removed,cleaned_rows
+red_wine,1599,240,1359
+white_wine,4898,937,3961
+combined_cleaned,6497,1177,5320
+combined_retained_duplicates,6497,0,6497

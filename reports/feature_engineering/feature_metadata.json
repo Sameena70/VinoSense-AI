@@ -1,0 +1,38 @@
+{
+  "total_features": 12,
+  "numeric_features": [
+    "fixed acidity",
+    "volatile acidity",
+    "citric acid",
+    "residual sugar",
+    "chlorides",
+    "free sulfur dioxide",
+    "total sulfur dioxide",
+    "density",
+    "pH",
+    "sulphates",
+    "alcohol"
+  ],
+  "categorical_features": [
+    "wine_type"
+  ],
+  "engineered_features": [],
+  "rejected_engineering_ideas": [
+    "Arbitrary physicochemical ratios (deferred/rejected: tree-based models naturally capture non-linear interactions without synthetic ratios).",
+    "Manual one-hot encoding of wine_type (deferred to scikit-learn Pipelines in Phase 6+ to prevent leakage)."
+  ],
+  "dtypes": {
+    "fixed acidity": "float64",
+    "volatile acidity": "float64",
+    "citric acid": "float64",
+    "residual sugar": "float64",
+    "chlorides": "float64",
+    "free sulfur dioxide": "float64",
+    "total sulfur dioxide": "float64",
+    "density": "float64",
+    "pH": "float64",
+    "sulphates": "float64",
+    "alcohol": "float64",
+    "wine_type": "str"
+  }
+}

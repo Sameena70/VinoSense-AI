@@ -1,0 +1,23 @@
+{
+  "target_column": "quality",
+  "target_dtype": "int64",
+  "feature_columns": [
+    "fixed acidity",
+    "volatile acidity",
+    "citric acid",
+    "residual sugar",
+    "chlorides",
+    "free sulfur dioxide",
+    "total sulfur dioxide",
+    "density",
+    "pH",
+    "sulphates",
+    "alcohol"
+  ],
+  "wine_type_values": [
+    "red",
+    "white"
+  ],
+  "scaling_required_for_trees": false,
+  "leakage_prevention": "Any future fitted transformations must be fit only on training folds via scikit-learn Pipelines."
+}

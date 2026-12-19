@@ -1,0 +1,29 @@
+{
+  "raw_integrity": {
+    "red_sha256_match": true,
+    "white_sha256_match": true
+  },
+  "split_integrity": {
+    "train_records": 4256,
+    "test_records": 1064,
+    "valid": true
+  },
+  "models_verified": {
+    "DummyRegressor": true,
+    "LinearRegression": true,
+    "DecisionTreeRegressor": true,
+    "RandomForestRegressor": true,
+    "TunedDecisionTreeRegressor": true,
+    "TunedRandomForestRegressor": true,
+    "DummyClassifier": true,
+    "LogisticRegression": true,
+    "DecisionTreeClassifier": true,
+    "RandomForestClassifier": true,
+    "TunedDecisionTreeClassifier": true,
+    "TunedRandomForestClassifier": true
+  },
+  "visualizations_count": 70,
+  "all_visualizations_non_empty": true,
+  "no_git_initialized": true,
+  "overall_status": "PASS"
+}

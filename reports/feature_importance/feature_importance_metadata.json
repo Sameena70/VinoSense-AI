@@ -1,0 +1,7 @@
+{
+  "test_records": 1064,
+  "permutation_repeats": 10,
+  "random_state": 42,
+  "regression_scoring": "neg_root_mean_squared_error",
+  "classification_scoring": "f1_macro"
+}

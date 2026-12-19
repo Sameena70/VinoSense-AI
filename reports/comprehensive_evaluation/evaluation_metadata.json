@@ -1,0 +1,6 @@
+{
+  "train_records": 4256,
+  "test_records": 1064,
+  "cv_splits": 5,
+  "random_state": 42
+}

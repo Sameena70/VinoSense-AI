@@ -1,0 +1,14 @@
+feature,importance
+num__alcohol,0.13199907228357805
+num__density,0.10614170160560567
+num__volatile acidity,0.09836491480102376
+num__total sulfur dioxide,0.08925938815285722
+num__free sulfur dioxide,0.08747840745836162
+num__chlorides,0.08695940917923305
+num__sulphates,0.08658372680540273
+num__residual sugar,0.07995036261297818
+num__pH,0.07922499784359041
+num__citric acid,0.0760256814575182
+num__fixed acidity,0.07186565375224023
+cat__wine_type_white,0.003115798011782211
+cat__wine_type_red,0.0030308860358287757

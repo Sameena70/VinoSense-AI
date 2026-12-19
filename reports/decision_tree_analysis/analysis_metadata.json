@@ -1,0 +1,6 @@
+{
+  "test_set_excluded_from_experiments": true,
+  "phase6_test_records": 1064,
+  "graphviz_used": false,
+  "visualization_backend": "sklearn.tree.plot_tree (Matplotlib)"
+}

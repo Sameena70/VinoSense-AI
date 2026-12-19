@@ -1,0 +1,10 @@
+{
+  "decision_tree_regressor": {
+    "random_state": 42,
+    "max_depth": null
+  },
+  "decision_tree_classifier": {
+    "random_state": 42,
+    "max_depth": null
+  }
+}

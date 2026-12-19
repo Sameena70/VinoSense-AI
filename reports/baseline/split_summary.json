@@ -1,0 +1,8 @@
+{
+  "total_records": 5320,
+  "train_records": 4256,
+  "test_records": 1064,
+  "overlap_count": 0,
+  "random_state": 42,
+  "stratified_on": "quality_class"
+}

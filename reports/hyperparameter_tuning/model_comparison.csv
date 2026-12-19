@@ -1,0 +1,13 @@
+model,mae,mse,rmse,r2,task,accuracy,balanced_accuracy,macro_f1,weighted_f1
+DummyRegressor,0.6995,0.7891,0.8883,-0.0,regression,,,,
+LinearRegression,0.5529,0.5134,0.7165,0.3494,regression,,,,
+DecisionTreeRegressor,0.6457,0.9013,0.9494,-0.1423,regression,,,,
+RandomForestRegressor,0.5234,0.467,0.6834,0.4082,regression,,,,
+TunedDecisionTreeRegressor,0.5679,0.5428,0.7367,0.3121,regression,,,,
+TunedRandomForestRegressor,0.5201,0.4576,0.6765,0.42,regression,,,,
+DummyClassifier,,,,,classification,0.437,0.3333,0.2027,0.2658
+LogisticRegression,,,,,classification,0.6062,0.5587,0.5693,0.5992
+DecisionTreeClassifier,,,,,classification,0.5254,0.5009,0.5028,0.5247
+RandomForestClassifier,,,,,classification,0.6391,0.6007,0.6122,0.6347
+TunedDecisionTreeClassifier,,,,,classification,0.6024,0.5528,0.5675,0.5951
+TunedRandomForestClassifier,,,,,classification,0.6429,0.6086,0.6216,0.6398

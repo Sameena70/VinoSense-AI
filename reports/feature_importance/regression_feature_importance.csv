@@ -1,0 +1,27 @@
+model,transformed_feature,original_feature,importance
+TunedRandomForestRegressor,num__alcohol,alcohol,0.17059276469815657
+TunedRandomForestRegressor,num__density,density,0.11877726737692511
+TunedRandomForestRegressor,num__volatile acidity,volatile acidity,0.09928290436290163
+TunedRandomForestRegressor,num__free sulfur dioxide,free sulfur dioxide,0.08807770116828294
+TunedRandomForestRegressor,num__total sulfur dioxide,total sulfur dioxide,0.08352224411984553
+TunedRandomForestRegressor,num__chlorides,chlorides,0.08216267978943942
+TunedRandomForestRegressor,num__sulphates,sulphates,0.08002473387530239
+TunedRandomForestRegressor,num__residual sugar,residual sugar,0.07127757680613557
+TunedRandomForestRegressor,num__citric acid,citric acid,0.06895569092324909
+TunedRandomForestRegressor,num__pH,pH,0.06860756154392357
+TunedRandomForestRegressor,num__fixed acidity,fixed acidity,0.061351493826774066
+TunedRandomForestRegressor,cat__wine_type_red,wine_type,0.0038267188494320527
+TunedRandomForestRegressor,cat__wine_type_white,wine_type,0.0035406626596320933
+TunedDecisionTreeRegressor,num__alcohol,alcohol,0.6143648959272585
+TunedDecisionTreeRegressor,num__volatile acidity,volatile acidity,0.1846097620285932
+TunedDecisionTreeRegressor,num__sulphates,sulphates,0.06679858663417539
+TunedDecisionTreeRegressor,num__free sulfur dioxide,free sulfur dioxide,0.05778362153748778
+TunedDecisionTreeRegressor,num__total sulfur dioxide,total sulfur dioxide,0.02639699147077515
+TunedDecisionTreeRegressor,num__chlorides,chlorides,0.017247169491647337
+TunedDecisionTreeRegressor,num__residual sugar,residual sugar,0.017076585464500808
+TunedDecisionTreeRegressor,num__fixed acidity,fixed acidity,0.008450912333143702
+TunedDecisionTreeRegressor,num__pH,pH,0.007271475112418058
+TunedDecisionTreeRegressor,num__citric acid,citric acid,0.0
+TunedDecisionTreeRegressor,num__density,density,0.0
+TunedDecisionTreeRegressor,cat__wine_type_red,wine_type,0.0
+TunedDecisionTreeRegressor,cat__wine_type_white,wine_type,0.0

@@ -1,0 +1,14 @@
+{
+  "experiment_train_records": 3404,
+  "experiment_val_records": 852,
+  "best_regression_candidate": {
+    "max_depth": 5,
+    "min_samples_leaf": 10,
+    "val_r2": 0.246
+  },
+  "best_classification_candidate": {
+    "max_depth": 8,
+    "min_samples_leaf": 1,
+    "val_macro_f1": 0.5232
+  }
+}

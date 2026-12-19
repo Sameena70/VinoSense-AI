@@ -1,0 +1,38 @@
+{
+  "regression": {
+    "train": {
+      "mae": 0.1956,
+      "mse": 0.065,
+      "rmse": 0.255,
+      "r2": 0.9156
+    },
+    "test": {
+      "mae": 0.5234,
+      "mse": 0.467,
+      "rmse": 0.6834,
+      "r2": 0.4082
+    }
+  },
+  "classification": {
+    "train": {
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "weighted_precision": 1.0,
+      "weighted_recall": 1.0,
+      "weighted_f1": 1.0
+    },
+    "test": {
+      "accuracy": 0.6391,
+      "balanced_accuracy": 0.6007,
+      "macro_precision": 0.6378,
+      "macro_recall": 0.6007,
+      "macro_f1": 0.6122,
+      "weighted_precision": 0.6396,
+      "weighted_recall": 0.6391,
+      "weighted_f1": 0.6347
+    }
+  }
+}

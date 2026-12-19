@@ -1,0 +1,33 @@
+{
+  "dataset_name": "UCI Wine Quality",
+  "source": "UCI Machine Learning Repository",
+  "url": "https://archive.ics.uci.edu/dataset/186/wine+quality",
+  "license": "CC BY 4.0",
+  "download_date": "2026-12-18",
+  "audit_status": "PASS",
+  "files": [
+    {
+      "name": "red_wine",
+      "filename": "winequality-red.csv",
+      "path": "data/raw/winequality-red.csv",
+      "size_bytes": 84199,
+      "sha256": "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+      "rows": 1599,
+      "columns": 12
+    },
+    {
+      "name": "white_wine",
+      "filename": "winequality-white.csv",
+      "path": "data/raw/winequality-white.csv",
+      "size_bytes": 264426,
+      "sha256": "76c3f809815c17c07212622f776311faeb31e87610d52c26d87d6e361b169836",
+      "rows": 4898,
+      "columns": 12
+    }
+  ],
+  "combined_assessment": {
+    "compatible": true,
+    "combined_rows": 6497,
+    "combined_columns_with_wine_type": 13
+  }
+}

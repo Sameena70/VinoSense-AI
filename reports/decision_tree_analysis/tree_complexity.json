@@ -1,0 +1,24 @@
+{
+  "regressor": {
+    "name": "DecisionTreeRegressor",
+    "depth": 25,
+    "n_leaves": 1392,
+    "total_nodes": 2783,
+    "n_features_used": 13,
+    "training_samples": 4256,
+    "leaf_samples_min": 1,
+    "leaf_samples_median": 2.0,
+    "leaf_samples_max": 49
+  },
+  "classifier": {
+    "name": "DecisionTreeClassifier",
+    "depth": 25,
+    "n_leaves": 1110,
+    "total_nodes": 2219,
+    "n_features_used": 13,
+    "training_samples": 4256,
+    "leaf_samples_min": 1,
+    "leaf_samples_median": 2.0,
+    "leaf_samples_max": 71
+  }
+}

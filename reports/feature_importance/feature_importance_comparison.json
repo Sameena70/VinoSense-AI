@@ -1,0 +1,100 @@
+{
+  "regression_rf_top5_native": [
+    {
+      "transformed_feature": "num__alcohol",
+      "importance": 0.17059276469815657
+    },
+    {
+      "transformed_feature": "num__density",
+      "importance": 0.11877726737692511
+    },
+    {
+      "transformed_feature": "num__volatile acidity",
+      "importance": 0.09928290436290163
+    },
+    {
+      "transformed_feature": "num__free sulfur dioxide",
+      "importance": 0.08807770116828294
+    },
+    {
+      "transformed_feature": "num__total sulfur dioxide",
+      "importance": 0.08352224411984553
+    }
+  ],
+  "classification_rf_top5_native": [
+    {
+      "transformed_feature": "num__alcohol",
+      "importance": 0.13278011351705565
+    },
+    {
+      "transformed_feature": "num__density",
+      "importance": 0.10656670064648835
+    },
+    {
+      "transformed_feature": "num__volatile acidity",
+      "importance": 0.09859909479806854
+    },
+    {
+      "transformed_feature": "num__total sulfur dioxide",
+      "importance": 0.08921252004742893
+    },
+    {
+      "transformed_feature": "num__sulphates",
+      "importance": 0.08657774230245338
+    }
+  ],
+  "regression_rf_top5_permutation": [
+    {
+      "feature": "alcohol",
+      "importance_mean": 0.11043519647514648,
+      "importance_std": 0.00663762708075124
+    },
+    {
+      "feature": "volatile acidity",
+      "importance_mean": 0.0483568187467011,
+      "importance_std": 0.0050490795210457965
+    },
+    {
+      "feature": "free sulfur dioxide",
+      "importance_mean": 0.04240869579018158,
+      "importance_std": 0.0038874957174212838
+    },
+    {
+      "feature": "density",
+      "importance_mean": 0.03467600728942337,
+      "importance_std": 0.002442956179266621
+    },
+    {
+      "feature": "sulphates",
+      "importance_mean": 0.023720552736421728,
+      "importance_std": 0.003589679627465927
+    }
+  ],
+  "classification_rf_top5_permutation": [
+    {
+      "feature": "alcohol",
+      "importance_mean": 0.1587871849578671,
+      "importance_std": 0.014862878804917606
+    },
+    {
+      "feature": "chlorides",
+      "importance_mean": 0.04243771352661803,
+      "importance_std": 0.007531878618644754
+    },
+    {
+      "feature": "volatile acidity",
+      "importance_mean": 0.040929178758149554,
+      "importance_std": 0.010388327440883631
+    },
+    {
+      "feature": "total sulfur dioxide",
+      "importance_mean": 0.03959585514923887,
+      "importance_std": 0.00725100955839154
+    },
+    {
+      "feature": "density",
+      "importance_mean": 0.03865971377632575,
+      "importance_std": 0.008669284216187645
+    }
+  ]
+}

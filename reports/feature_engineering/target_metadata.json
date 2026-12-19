@@ -1,0 +1,37 @@
+{
+  "regression_target": {
+    "name": "quality",
+    "dtype": "int64",
+    "min": 3,
+    "max": 9,
+    "records": 5320
+  },
+  "classification_target": {
+    "name": "quality_class",
+    "classes": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "thresholds": {
+      "Low": "quality <= 5",
+      "Medium": "quality == 6",
+      "High": "quality >= 7"
+    },
+    "distribution": {
+      "Low": {
+        "count": 1988,
+        "percentage": 37.37
+      },
+      "Medium": {
+        "count": 2323,
+        "percentage": 43.67
+      },
+      "High": {
+        "count": 1009,
+        "percentage": 18.97
+      }
+    },
+    "records": 5320
+  }
+}

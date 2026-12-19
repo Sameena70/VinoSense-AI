@@ -1,0 +1,5 @@
+model,mae,mse,rmse,r2
+DummyRegressor,0.6995,0.7891,0.8883,-0.0
+LinearRegression,0.5529,0.5134,0.7165,0.3494
+DecisionTreeRegressor,0.6457,0.9013,0.9494,-0.1423
+RandomForestRegressor,0.5234,0.467,0.6834,0.4082

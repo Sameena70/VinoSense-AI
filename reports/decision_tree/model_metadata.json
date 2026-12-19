@@ -1,0 +1,31 @@
+{
+  "split": {
+    "train_records": 4256,
+    "test_records": 1064,
+    "random_state": 42
+  },
+  "features": [
+    "fixed acidity",
+    "volatile acidity",
+    "citric acid",
+    "residual sugar",
+    "chlorides",
+    "free sulfur dioxide",
+    "total sulfur dioxide",
+    "density",
+    "pH",
+    "sulphates",
+    "alcohol",
+    "wine_type"
+  ],
+  "models": {
+    "decision_tree_regressor": {
+      "random_state": 42,
+      "max_depth": null
+    },
+    "decision_tree_classifier": {
+      "random_state": 42,
+      "max_depth": null
+    }
+  }
+}
